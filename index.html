@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Giardino dei Fiori</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Momo+Signature&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #e0ffff;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-family: 'Momo Signature', cursive;
+      color: #4a235a;
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+    .giardino {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .fiore {
+      border: 2px solid #ffd1dc;
+      border-radius: 10px;
+      background-color: #fff0f5;
+      width: 150px;
+      padding: 10px;
+      text-align: center;
+    }
+    .fiore img {
+      width: 100px;
+      height: auto;
+    }
+    .fiore figcaption {
+      font-size: 16px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+    ul li {
+      margin: 5px 0;
+    }
+    ul li a {
+      text-decoration: none;
+      color: #4a235a;
+      font-weight: bold;
+      font-family: 'Poppins', sans-serif;
+    }
+    ul li a:hover {
+      text-decoration: underline;
+      color: #ff69b4;
+    }
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Giardino dei Fiori</h1>
+  <p>I miei fiori preferiti:</p>
+
+  <div class="giardino">
+    <figure class="fiore">
+      <img src="risorse/img/giglio.png" alt="Giglio">
+      <figcaption>Giglio</figcaption>
+    </figure>
+
+    <figure class="fiore">
+      <img src="risorse/img/rosa.png" alt="Rosa">
+      <figcaption>Rosa</figcaption>
+    </figure>
+
+    <figure class="fiore">
+      <img src="risorse/img/plumeria.png" alt="Plumeria">
+      <figcaption>Plumeria</figcaption>
+    </figure>
+
+    <figure class="fiore">
+      <img src="risorse/img/passiflora.png" alt="Passiflora">
+      <figcaption>Passiflora</figcaption>
+    </figure>
+  </div>
+
+  <audio src="risorse/audio/musica.mp3" controls autoplay loop></audio>
+
+  <p>Scopri di più sui fiori:</p>
+  <ul>
+    <li><a href="https://it.wikipedia.org/wiki/Lilium" target="_blank">Giglio</a></li>
+    <li><a href="https://it.wikipedia.org/wiki/Rosa_%28botanica%29" target="_blank">Rosa</a></li>
+    <li><a href="https://it.wikipedia.org/wiki/Plumeria" target="_blank">Plumeria</a></li>
+    <li><a href="https://it.wikipedia.org/wiki/Passiflora" target="_blank">Passiflora</a></li>
+  </ul>
+
+</body>
+</html>
